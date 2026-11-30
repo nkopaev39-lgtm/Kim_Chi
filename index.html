@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<ol class="card"></ol>
+<html lang="en">
+<head>
+    <link rel="stylesheet"  href="Визуал.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kim Chi</title>
+    <a href="#top" id="backToTopBtn" title="Вернуться наверх">🚀</a>
+  <header class="site-header">
+  <div class="logo">
+    <a href="#lobby" class="pon">
+      <button onclick="location.reload();"><img src="kim chi.png" width="130" height="170px" /></button>
+    </a>
+  </div>
+  <div class="menu">
+    <ul>
+      <li><a href="#stolik">Забронировать столик</a></li>
+      <li><a href="#O_nas">О нас</a></li>
+      <li><a href="#menu">Меню</a></li>
+      <li><a href="#contacts">Контакты</a></li>
+    </ul>
+  <div class="tel">
+  </div>
+  
+</header>
+  <section class="hero-section">
+    <img src="еда.png" alt="Корейская еда" class="image-container">
+    <div class="text-overlay">
+      <h1>Добро пожаловать в Kim Chi</h1>
+      <p>Погрузитесь в мир ярких вкусов и древних традиций Кореи. Каждое блюдо в нашем меню — это гармония пяти вкусов: острого, сладкого, солёного, кислого и умами. Мы используем только свежие продукты и аутентичные рецепты.</p>
+    </div>
+  </section>
+</div>
+<section id="stolik"></section>
+<div style="text-align: center;" class="lol">
+  <h1>Забронировать столик</h1>
+</div>
+<hr class="gon">
+
+<form id="form" class="form">
+
+
+  <div class="form-group">
+    <label for="name">Ваше имя * (2–50 символов)</label>
+    <input
+      type="text"
+      id="name"
+      name="name"
+      placeholder="Введите ваше имя"
+      required
+      minlength="2"
+      maxlength="50"
+    >
+    <span class="error-message" id="nameError"></span>
+  </div>
+
+  <div class="form-group">
+    <label for="phone">Номер телефона *</label>
+    <input
+      type="tel"
+      id="phone"
+      name="phone"
+      placeholder="+7 (XXX) XXX-XX-XX"
+      required
+      maxlength="18"
+    >
+    <span class="error-message" id="phoneError"></span>
+  </div>
+
+  <div class="form-group">
+    <label for="email">Почта *</label>
+    <input
+      type="email"
+      id="email"
+      name="email"
+      placeholder="XXX@gmail.com"
+      required
+    >
+    <span class="error-message" id="phoneError"></span>
+  </div>
+  
+  <div class="form-group">
+    <label for="eventDate">Дата визита *</label>
+    <input
+      type="date"
+      id="eventDate"
+      name="eventDate"
+      required
+      min="2026-01-01"
+      max="2030-12-31"
+    >
+    <span class="error-message" id="dateError"></span>
+  </div>
+  <button type="submit" class="submit-btn" href="#top" >Забронировать</button>
+  <p class="succes disp">Сообщение доставленно!</p>
+</form>
+
+<section id="O_nas"></section>
+<div style="text-align: center;" class="lol">
+  <h1>О нас</h1>
+</div>
+<hr class="gon">
+<div class="about-container">
+  <p><h3>Мы рады приветствовать Вас в нашем ресторане корейской кухни “Kim Chi”! Наше кафе известна своим гостеприимством и добрососедством.</h3></p>
+  <p class="lol"><h3>В “Kim Chi”, мы стремимся передать Вам все тепло и любовь, которые вкладываем в каждое блюдо. Мы готовим наши блюда с любовью и страстью, используя только свежие и высококачественные ингредиенты. В нашем меню Вы найдете традиционные корейские блюда, которые обязательно покорят Ваше сердце своим неповторимым вкусом и ароматом.</h3></p>
+  <p class="lol"><h3>Наша цель – сделать Ваш визит в “Kim Chi” незабываемым и приятным. Здесь Вы сможете насладиться атмосферой настоящего корейского гостеприимства, провести время с друзьями и близкими. Мы с радостью поможем Вам определиться с выбором блюд, чтобы полностью удовлетворить Ваши вкусовые предпочтения.</h3></p>
+  <p class="lol"><h3>Приходите в “Kim Chi”, чтобы окунуться в мир грузинской культуры, попробовать настоящую вкусную еду и насладиться теплой атмосферой. Мы гарантируем Вам незабываемый и приятный вечер!</h3></p>
+</div>
+<section id="menu"></section>
+<div style="text-align: center;" class="lol">
+  <h1>Меню</h1>
+</div>
+<hr class="gon">
+<h2 class="lox">lol</h2>
+<main class="menu-container" >
+<!-- Соджу -->
+    <div class="menu-item" data-category="soups">
+      <img src="Соджу.jpg" alt="Кимчи-ччиге">
+      <div class="menu-item-content">
+        <h3>Соджу</h3>
+        <div class="price">720 ₽</div>
+        <p> традиционный корейский алкогольный напиток, который часто называют «корейской водкой».</p>
+      </div>
+    </div>
+
+    <!-- Милкис -->
+    <div class="menu-item" data-category="soups">
+      <img src="Милкис.jpeg" alt="Кимчи-ччиге">
+      <div class="menu-item-content">
+        <h3>Милкис</h3>
+        <div class="price">210 ₽</div>
+        <p>Безалкогольный газированный напиток, который сочетает в себе мягкий сливочный вкус молока с освежающим вкусом газировки. </p>
+      </div>
+    </div>
+
+    <!-- Макколи -->
+    <div class="menu-item" data-category="soups">
+      <img src="Макколи.png" alt="Кимчи-ччиге">
+      <div class="menu-item-content">
+        <h3>Макколи</h3>
+        <div class="price">830 ₽</div>
+        <p> традиционный корейский алкогольный напиток, который изготавливают из забродившего риса.</p>
+      </div>
+    </div>
+
+<!-- Ёт -->
+    <div class="menu-item" data-category="soups">
+      <img src="Ёт.png" alt="Кимчи-ччиге">
+      <div class="menu-item-content">
+        <h3>Ёт</h3>
+        <div class="price">340 ₽</div>
+        <p> сладкая тянучка из зёрен, которые пропаривают, ферментируют и затем проваривают.</p>
+      </div>
+    </div>
+
+    <!-- Канчжон -->
+    <div class="menu-item" data-category="soups">
+      <img src="Канчжон.webp" alt="Кимчи-ччиге">
+      <div class="menu-item-content">
+        <h3>Канчжон</h3>
+        <div class="price">1100 ₽</div>
+        <p> хвойные конфеты из муки клейкого риса со сладким и пикантным вкусом.</p>
+      </div>
+    </div>
+
+<!-- Тток -->
+    <div class="menu-item" data-category="soups">
+      <img src="Тток.jpg" alt="Кимчи-ччиге">
+      <div class="menu-item-content">
+        <h3>Тток</h3>
+        <div class="price">410 ₽</div>
+        <p> традиционный корейский десерт, рисовый пирожок или лепёшка из клейкого риса или рисовой муки. </p>
+      </div>
+    </div>
+
+    <!-- Суп Кимчи-ччиге -->
+    <div class="menu-item" data-category="soups">
+      <img src="Кимчи-ччиге.webp" alt="Кимчи-ччиге">
+      <div class="menu-item-content">
+        <h3>Кимчи-ччиге</h3>
+        <div class="price">450 ₽</div>
+        <p>Острый суп с кимчи, свининой и тофу</p>
+      </div>
+    </div>
+
+    <!-- Бибимбап -->
+    <div class="menu-item" data-category="rice-dishes">
+      <img src="Бибимбап.jpg" alt="Бибимбап">
+      <div class="menu-item-content">
+        <h3>Бибимбап</h3>
+        <div class="price">520 ₽</div>
+        <p>Рис с овощами, мясом и жареным яйцом</p>
+      </div>
+    </div>
+
+    <!-- Кимчи из пекинской капусты -->
+    <div class="menu-item" data-category="kimchi">
+      <img src="Кимчи из пекинской капусты.jpg" alt="Кимчи">
+      <div class="menu-item-content">
+        <h3>Кимчи из пекинской капусты</h3>
+        <div class="price">280 ₽</div>
+        <p>Традиционное острое ферментированное блюдо</p>
+      </div>
+    </div>
+
+    <!-- Токпокки -->
+    <div class="menu-item" data-category="snacks">
+      <img src="Токпокки.webp" alt="Токпокки">
+      <div class="menu-item-content">
+        <h3>Токпокки</h3>
+        <div class="price">380 ₽</div>
+        <p>Рисовые клецки в остром соусе</p>
+      </div>
+    </div>
+
+    <!-- Самгёпсаль -->
+    <div class="menu-item" data-category="meat">
+      <img src="Самгёпсаль.webp" alt="Самгёпсаль">
+      <div class="menu-item-content">
+        <h3>Самгёпсаль</h3>
+        <div class="price">650 ₽</div>
+        <p>Жареная свиная грудинка с овощами и соусами</p>
+      </div>
+    </div>
+
+    <!-- Пибимпап с морепродуктами -->
+    <div class="menu-item" data-category="rice-dishes">
+      <img src="Пибимпап.jpg" alt="Пибимпап">
+      <div class="menu-item-content">
+        <h3>Пибимпап с морепродуктами</h3>
+        <div class="price,
+        ">580 ₽</div>
+        <p>Рис с морепродуктами, овощами и соусом кочуджан</p>
+      </div>
+    </div>
+  </main>
+<section class="contacts" id="contacts">
+  <div class="container">
+    <h2>Контакты</h2>
+    <p class="subtitle">Будем рады видеть вас в нашем ресторане!</p>
+
+    <div class="contacts-grid">
+      <!-- Левая колонка — информация -->
+      <div class="contact-info">
+        <div class="contact-item">
+          <h3>Адрес</h3>
+          <p>Адрес: Москва, ул. Бауманская, 33/2с3</p>
+        </div>
+
+        <div class="contact-item">
+          <h3>Телефон</h3>
+          <p><a href="tel:+74951234567">+7 (929) 932‑65‑33</a></p>
+        </div>
+
+        <div class="contact-item">
+          <h3>Email</h3>
+          <p><a href="mailto:nkopaev39@gmail.com">info@kimchi.com</a></p>
+        </div>
+
+        <div class="contact-item">
+          <h3>Время работы</h3>
+          <p>Пн–Чт: 11:00–23:00<br>Пт–Вс: 11:00–00:00</p>
+        </div>
+
+        <div class="contact-item">
+          <h3>Соцсети</h3>
+          <div class="social-links">
+            <a href="#" aria-label="Telegram">Telegram</a>
+            <a href="#" aria-label="VK">VK</a>
+            <a href="#" aria-label="Instagram">Instagram</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Правая колонка — карта и форма -->
+      <div class="contact-form">
+        <h3>Оставить заявку</h3>
+        <form id="contactForm">
+          <div class="form-group">
+            <label for="name">Ваше имя *</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Телефон *</label>
+            <input type="tel" id="phone" name="phone" required>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Сообщение</label>
+            <textarea id="message" name="message" rows="4"></textarea>
+          </div>
+
+          <button type="submit" class="submit-btn">Отправить</button>
+        </form>
+
+        </div>
+      </div>
+    </div>
+  </div>
+<script>
+    const eventForm = document.getElementById('eventForm');
+    const contactForm = document.getElementById('contactForm');
+    const modal = document.getElementById('bookingModal');
+    const closeModalElements = document.querySelectorAll('.close-modal, #closeModalBtn');
+
+    function openModal(text) {
+      document.getElementById('modalMessage').textContent = text;
+      modal.style.display = 'flex';
+    }
+
+    if (eventForm) {
+      eventForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('name').value;
+        openModal(`Уважаемый(а) ${name}, ваш столик успешно забронирован! Ждем вас в гости.`);
+        eventForm.reset();
+      });
+    }
+
+    if (contactForm) {
+      contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        openModal('Спасибо за ваше сообщение! Мы ответим вам на указанный телефон в ближайшее время.');
+        contactForm.reset();
+      });
+    }
+
+    closeModalElements.forEach(el => {
+      el.addEventListener('click', () => {
+        modal.style.display = 'none';
+      });
+    });
+
+    window.addEventListener('click', (e) => {
+      if (e.target === modal) {
+        modal.style.display = 'none';
+      }
+    });
+    const backBtn = document.getElementById('backToTopBtn');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 400) {
+        backBtn.style.display = 'flex';
+      } else {
+        backBtn.style.display = 'none';
+      }
+    });
+</script>
+</section>
+</head>
+<script src="order.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</html>
+</body>

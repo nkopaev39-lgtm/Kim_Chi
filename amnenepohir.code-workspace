@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../ишсымрвмишныими"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "ишсымрвмишныими"
+	}
+}
